@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0012_内科病证__累及脾_N1398",
+  "domain": "Syndrome",
+  "sample_size_N": 1398,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "基于计量学的内科病证累及脾1398证候辨治规律与配伍规律横向统计综述",
+      "seo_description": "本专题基于1398个内科病证—累及脾类证候样本，横向统计核心症状（里急后重、腹痛绵绵喜温喜按各占4.4%）、高频方剂（乌梅丸9.7%、真人养脏汤8.7%）与核心药材（茯苓40.3%、白术40.1%、干姜34.5%），并揭示主要转归为脾肾阳虚证（7.9%）、常见夹杂寒湿困脾证（4.6%），针灸以足三里、中脘、脾俞为主，为科研与临床提供量化循证依据。",
+      "seo_keywords": [
+        "内科病证累及脾",
+        "1398证候统计",
+        "脾肾阳虚证转归",
+        "乌梅丸配伍规律",
+        "茯苓白术干姜高频",
+        "寒湿困脾证夹杂",
+        "足三里中脘脾俞",
+        "中医证候计量学综述"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的内科病证—累及脾类1398个证候辨治规律横向统计综述",
+      "summary": "本数据集系统整合1398个归属内科病证且累及脾的中医证候样本，从症状、方剂、药材、转归、夹杂证与针灸多维度进行横向计量学统计。症状层面以里急后重与腹痛绵绵喜温喜按（各4.4%）最为突出，提示脾虚湿滞、寒热错杂的病机特征；方剂以乌梅丸（9.7%）与真人养脏汤（8.7%）居前，体现温阳固涩与寒温并用的治疗思路；药材层面茯苓（40.3%）、白术（40.1%）、干姜（34.5%）构成健脾温中核心药组。证候转归以脾肾阳虚证（7.9%）为主，夹杂证以寒湿困脾证（4.6%）多见，针灸高频选用足三里、中脘、脾俞。本综述为脾系病证辨证论治的循证化与标准化提供量化数据支撑。",
+      "methodology_note": "采用多维正交分组方法，按病证大类×累及脏腑维度对1398个证候样本进行切分，并对症状、方剂、药材、转归证、夹杂证及腧穴六个维度分别开展频次与占比计量统计，结合证候演化网络梳理传变路径，确保各指标可横向比较与溯源复核。"
+    },
+    "zh-TW": {
+      "seo_title": "基於計量學的內科病證累及脾1398證候辨治規律與配伍規律橫向統計綜述",
+      "seo_description": "本專題基於1398個內科病證—累及脾類證候樣本，橫向統計核心症狀（裡急後重、腹痛綿綿喜溫喜按各佔4.4%）、高頻方劑（烏梅丸9.7%、真人養髒湯8.7%）與核心藥材（茯苓40.3%、白朮40.1%、乾薑34.5%），並揭示主要轉歸為脾腎陽虛證（7.9%）、常見夾雜寒溼困脾證（4.6%），針灸以足三里、中脘、脾俞為主，為科研與臨床提供量化循證依據。",
+      "seo_keywords": [
+        "內科病證累及脾",
+        "1398證候統計",
+        "脾腎陽虛證轉歸",
+        "烏梅丸配伍規律",
+        "茯苓白朮乾薑高頻",
+        "寒溼困脾證夾雜",
+        "足三里中脘脾俞",
+        "中醫證候計量學綜述"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的內科病證—累及脾類1398個證候辨治規律橫向統計綜述",
+      "summary": "本資料集系統整合1398個歸屬內科病證且累及脾的中醫證候樣本，從症狀、方劑、藥材、轉歸、夾雜證與針灸多維度進行橫向計量學統計。症狀層面以裡急後重與腹痛綿綿喜溫喜按（各4.4%）最為突出，提示脾虛溼滯、寒熱錯雜的病機特徵；方劑以烏梅丸（9.7%）與真人養髒湯（8.7%）居前，體現溫陽固澀與寒溫並用的治療思路；藥材層面茯苓（40.3%）、白朮（40.1%）、乾薑（34.5%）構成健脾溫中核心藥組。證候轉歸以脾腎陽虛證（7.9%）為主，夾雜證以寒溼困脾證（4.6%）多見，針灸高頻選用足三里、中脘、脾俞。本綜述為脾系病證辨證論治的循證化與標準化提供量化資料支撐。",
+      "methodology_note": "採用多維正交分組方法，按病證大類×累及臟腑維度對1398個證候樣本進行切分，並對症狀、方劑、藥材、轉歸證、夾雜證及腧穴六個維度分別開展頻次與佔比計量統計，結合證候演化網路梳理傳變路徑，確保各指標可橫向比較與溯源複核。"
+    },
+    "en": {
+      "seo_title": "Spleen-Involved Internal Medicine Syndromes: Statistical Review of 1398 Cases and Herbal Compatibility Patterns",
+      "seo_description": "This topic analyzes 1398 spleen-involved internal medicine syndrome samples, profiling core symptoms (tenesmus and persistent abdominal pain, 4.4% each), top formulas (Wumei Wan 9.7%, Zhenren Yangzang Tang 8.7%) and herbs (Poria 40.3%, Atractylodes 40.1%, dried ginger 34.5%). Key progression is spleen-kidney yang deficiency (7.9%), with cold-damp spleen encumbrance (4.6%) as the leading confounder; acupuncture centers on Zusanli, Zhongwan and Pishu, offering quantified evidence for researchers and clinicians.",
+      "seo_keywords": [
+        "spleen-involved syndromes",
+        "1398 syndrome statistics",
+        "spleen-kidney yang deficiency",
+        "Wumei Wan compatibility",
+        "Poria Atractylodes ginger",
+        "cold-damp spleen encumbrance",
+        "Zusanli Zhongwan Pishu",
+        "TCM syndrome metrology review"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of Diagnostic and Treatment Patterns in 1398 Spleen-Involved Internal Medicine Syndromes Based on TCM Syndrome Evolution Networks and Metrology",
+      "summary": "This dataset systematically integrates 1398 TCM syndrome samples classified under internal medicine and involving the spleen, performing cross-sectional metrological statistics across six dimensions: symptoms, formulas, herbs, progression, confounding syndromes and acupuncture. Tenesmus and persistent abdominal pain preferring warmth and pressure (4.4% each) dominate the symptom profile, reflecting spleen deficiency with damp stagnation and mixed cold-heat pathogenesis. Wumei Wan (9.7%) and Zhenren Yangzang Tang (8.7%) lead formula usage, indicating warming-yang astringency with combined cold-heat strategies. Poria (40.3%), Atractylodes (40.1%) and dried ginger (34.5%) form the core spleen-strengthening, middle-warming herb cluster. Spleen-kidney yang deficiency (7.9%) is the principal progression, while cold-damp spleen encumbrance (4.6%) is the most frequent confounder; Zusanli, Zhongwan and Pishu are the top acupoints. This review provides quantified evidence for evidence-based standardization of spleen-related syndrome differentiation.",
+      "methodology_note": "A multi-dimensional orthogonal grouping method was applied, partitioning 1398 syndrome samples by disease category × affected organ. Frequency and proportion statistics were computed independently across symptoms, formulas, herbs, progression syndromes, confounding syndromes and acupoints, with syndrome evolution networks used to map transmission pathways, ensuring cross-comparability and traceable verification of all indicators."
+    },
+    "ja": {
+      "seo_title": "計量学に基づく内科病証・脾累及1398証候の辨治規律と配伍規律の横断統計レビュー",
+      "seo_description": "本特集は脾に累及する内科病証1398証候サンプルを横断統計し、核心症状（裏急後重・腹痛綿綿喜温喜按が各4.4%）、高頻方剤（烏梅丸9.7%、真人養臓湯8.7%）、核心薬材（茯苓40.3%、白朮40.1%、乾姜34.5%）を明らかにした。主な転帰は脾腎陽虚証（7.9%）、夾雑証は寒湿困脾証（4.6%）が最多。鍼灸は足三里・中脘・脾兪が中心で、研究者と臨床医に量的エビデンスを提供する。",
+      "seo_keywords": [
+        "脾累及内科病証",
+        "1398証候統計",
+        "脾腎陽虚証転帰",
+        "烏梅丸配伍規律",
+        "茯苓白朮乾姜高頻",
+        "寒湿困脾証夾雑",
+        "足三里中脘脾兪",
+        "中医証候計量学レビュー"
+      ],
+      "paper_title": "中医証候進化ネットワークと計量学に基づく内科病証・脾累及類1398証候の辨治規律横断統計レビュー",
+      "summary": "本データセットは内科病証に属し脾に累及する1398の中医証候サンプルを体系的に統合し、症状・方剤・薬材・転帰・夾雑証・鍼灸の6次元で横断計量統計を実施した。症状では裏急後重と腹痛綿綿喜温喜按（各4.4%）が突出し、脾虚湿滞と寒熱錯雑の病機を示す。方剤は烏梅丸（9.7%）と真人養臓湯（8.7%）が上位で、温陽固渋と寒温併用の治療思路を反映する。薬材は茯苓（40.3%）、白朮（40.1%）、乾姜（34.5%）が健脾温中の中核を構成する。証候転帰は脾腎陽虚証（7.9%）が主で、夾雑証は寒湿困脾証（4.6%）が多い。鍼灸は足三里・中脘・脾兪が高頻で選用される。本レビューは脾系病証の弁証論治のエビデンス化と標準化に量的データを提供する。",
+      "methodology_note": "多次元直交分组法を用い、病証大類×累及臓腑の次元で1398証候サンプルを分割し、症状・方剤・薬材・転帰証・夾雑証・腧穴の6次元それぞれで頻度と占比の計量統計を行った。証候進化ネットワークにより伝変経路を整理し、全指標の横断比較とトレーサビリティを確保した。"
+    },
+    "fr": {
+      "seo_title": "Syndromes de Médecine Interne avec Atteinte de la Rate : Revue Statistique de 1398 Cas et Règles de Compatibilité des Plantes",
+      "seo_description": "Ce sujet analyse 1398 échantillons de syndromes de médecine interne avec atteinte de la rate, profilant les symptômes clés (ténesme et douleur abdominale persistante, 4,4 % chacun), les formules principales (Wumei Wan 9,7 %, Zhenren Yangzang Tang 8,7 %) et les plantes (Poria 40,3 %, Atractylodes 40,1 %, gingembre séché 34,5 %). La progression dominante est le déficit de yang de la rate et du rein (7,9 %), avec l'envahissement de la rate par le froid-humide (4,6 %) comme principal facteur confondant ; l'acupuncture cible Zusanli, Zhongwan et Pishu, offrant des preuves quantifiées aux chercheurs et cliniciens.",
+      "seo_keywords": [
+        "syndromes atteinte rate",
+        "1398 syndromes statistiques",
+        "déficit yang rate rein",
+        "compatibilité Wumei Wan",
+        "Poria Atractylodes gingembre",
+        "froid-humide rate",
+        "Zusanli Zhongwan Pishu",
+        "revue métrologie syndromes MTC"
+      ],
+      "paper_title": "Revue Statistique Transversale des Règles de Diagnostic et de Traitement de 1398 Syndromes de Médecine Interne avec Atteinte de la Rate, Fondée sur les Réseaux d'Évolution des Syndromes et la Métrologie de la MTC",
+      "summary": "Ce jeu de données intègre systématiquement 1398 échantillons de syndromes de MTC classés en médecine interne et impliquant la rate, réalisant des statistiques métrologiques transversales sur six dimensions : symptômes, formules, plantes, progression, syndromes confondants et acupuncture. Le ténesme et la douleur abdominale persistante soulagée par la chaleur et la pression (4,4 % chacun) dominent le profil symptomatique, reflétant un déficit de la rate avec stagnation d'humidité et pathogenèse froide-chaude mixte. Wumei Wan (9,7 %) et Zhenren Yangzang Tang (8,7 %) mènent l'usage des formules, illustrant une stratégie d'astringence par réchauffement du yang combinée au froid et au chaud. Poria (40,3 %), Atractylodes (40,1 %) et le gingembre séché (34,5 %) constituent le noyau végétal de fortification de la rate et de réchauffement du milieu. Le déficit de yang de la rate et du rein (7,9 %) est la progression principale, tandis que l'envahissement de la rate par le froid-humide (4,6 %) est le confondant le plus fréquent ; Zusanli, Zhongwan et Pishu sont les points majeurs. Cette revue fournit des preuves quantifiées pour la standardisation fondée sur les données du diagnostic différentiel des syndromes spléniques.",
+      "methodology_note": "Une méthode de groupement orthogonal multidimensionnel a été appliquée, partitionnant les 1398 échantillons de syndromes selon la catégorie de maladie × organe atteint. Des statistiques de fréquence et de proportion ont été calculées indépendamment pour les symptômes, formules, plantes, syndromes de progression, syndromes confondants et points d'acupuncture, les réseaux d'évolution des syndromes servant à cartographier les voies de transmission, garantissant la comparabilité transversale et la traçabilité de tous les indicateurs."
+    },
+    "es": {
+      "seo_title": "Síndromes de Medicina Interna con Afectación del Bazo: Revisión Estadística de 1398 Casos y Reglas de Compatibilidad de Hierbas",
+      "seo_description": "Este tema analiza 1398 muestras de síndromes de medicina interna con afectación del bazo, perfilando síntomas clave (tenesmo y dolor abdominal persistente, 4,4 % cada uno), fórmulas principales (Wumei Wan 9,7 %, Zhenren Yangzang Tang 8,7 %) y hierbas (Poria 40,3 %, Atractylodes 40,1 %, jengibre seco 34,5 %). La progresión dominante es el déficit de yang de bazo y riñón (7,9 %), con la invasión del bazo por frío-humedad (4,6 %) como principal factor de confusión; la acupuntura se centra en Zusanli, Zhongwan y Pishu, ofreciendo evidencia cuantificada a investigadores y clínicos.",
+      "seo_keywords": [
+        "síndromes afectación bazo",
+        "1398 síndromes estadística",
+        "déficit yang bazo riñón",
+        "compatibilidad Wumei Wan",
+        "Poria Atractylodes jengibre",
+        "frío-humedad bazo",
+        "Zusanli Zhongwan Pishu",
+        "revisión metrología síndromes MTC"
+      ],
+      "paper_title": "Revisión Estadística Transversal de los Patrones de Diagnóstico y Tratamiento de 1398 Síndromes de Medicina Interna con Afectación del Bazo, Basada en Redes de Evolución de Síndromes y Metrología de la MTC",
+      "summary": "Este conjunto de datos integra sistemáticamente 1398 muestras de síndromes de MTC clasificados en medicina interna e implicando el bazo, realizando estadísticas metro lógicas transversales en seis dimensiones: síntomas, fórmulas, hierbas, progresión, síndromes de confusión y acupuntura. El tenesmo y el dolor abdominal persistente aliviado por calor y presión (4,4 % cada uno) dominan el perfil sintomático, reflejando déficit de bazo con estancamiento de humedad y patogénesis mixta frío-calor. Wumei Wan (9,7 %) y Zhenren Yangzang Tang (8,7 %) lideran el uso de fórmulas, ilustrando una estrategia de astringencia por calentamiento del yang combinada con frío y calor. Poria (40,3 %), Atractylodes (40,1 %) y el jengibre seco (34,5 %) constituyen el núcleo de hierbas para fortalecer el bazo y calentar el medio. El déficit de yang de bazo y riñón (7,9 %) es la progresión principal, mientras que la invasión del bazo por frío-humedad (4,6 %) es el factor de confusión más frecuente; Zusanli, Zhongwan y Pishu son los puntos principales. Esta revisión aporta evidencia cuantificada para la estandarización basada en datos del diagnóstico diferencial de síndromes esplénicos.",
+      "methodology_note": "Se aplicó un método de agrupación ortogonal multidimensional, particionando las 1398 muestras de síndromes según categoría de enfermedad × órgano afectado. Se calcularon estadísticas de frecuencia y proporción de forma independiente para síntomas, fórmulas, hierbas, síndromes de progresión, síndromes de confusión y puntos de acupuntura, empleando redes de evolución de síndromes para mapear las vías de transmisión, garantizando la comparabilidad transversal y la trazabilidad de todos los indicadores."
+    }
+  }
+}
